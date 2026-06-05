@@ -1,3 +1,5 @@
+export const dynamic = 'force-dynamic'
+
 import Link from 'next/link'
 import { getAllCalls, getRecentCalls } from '@/lib/db'
 import CallHistoryTable from '@/components/CallHistoryTable'
