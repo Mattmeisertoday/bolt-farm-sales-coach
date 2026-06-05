@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #1C2E1E;
+  --color-cream: #F5F0E8;
+  --color-amber: #C8861A;
+  --color-bark: #6B4F3A;
+  --color-moss: #4A6741;
+  --color-alert: #B94A2C;
+  --color-success: #3A7D44;
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+body {
+  background-color: var(--color-cream);
+  font-family: var(--font-body);
+  color: #2d2d2d;
+}
